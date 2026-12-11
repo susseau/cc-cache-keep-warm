@@ -24,3 +24,6 @@ graphify-out/
 
 # aby — worktree i artefakty runtime
 .aby/planning/
+
+# Beads / Dolt (bd doctor)
+.beads/proxieddb/
