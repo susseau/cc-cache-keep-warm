@@ -38,6 +38,18 @@
   "rules": { "root": "~/projects/rules" },
   "planning": { "track": "classic" },
   "gates": {
-    "check": "claude plugin validate --strict . && claude plugin validate --strict ./.claude-plugin/plugin.json"
+    "check": "claude plugin validate --strict . && claude plugin validate --strict ./.claude-plugin/plugin.json",
+    "lint": "bunx markdownlint-cli2@0.23.2 '**/*.md'"
+  },
+  "line_width": {
+    "width": 100,
+    "files": [
+      "docs/plans/**/*.md",
+      "docs/specs/**/*.md",
+      "docs/discovery/**/*.md",
+      "docs/rules/**/*.md",
+      "docs/reports/**/*.md",
+      "docs/adr/**/*.md"
+    ]
   }
 }
